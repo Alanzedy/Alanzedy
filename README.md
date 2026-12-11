@@ -1,4 +1,10 @@
-# Desenvolvimento web · WordPress e JavaScript
+# Alan de Mello
+
+**[Abrir meu portfólio](https://alanzedy.github.io/Alanzedy/)**
+
+[![Prévia da página inicial do portfólio de Alan de Mello](portfolio-preview.jpg)](https://alanzedy.github.io/Alanzedy/)
+
+## Desenvolvimento web · WordPress e JavaScript
 
 Crio sites responsivos e funcionalidades que conectam a navegação do cliente à gestão pelo WordPress.
 
